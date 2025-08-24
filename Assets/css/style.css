@@ -1,0 +1,287 @@
+header {
+  background-color: black;
+}
+
+.logo {
+  font-size: 70px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.navbar-toggler {
+  background-color: white;
+}
+
+.text-baniere {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.link3 {
+  color: white;
+  font-size: 30px;
+}
+
+.link3:hover {
+  color: white;
+}
+
+.link1 {
+  color: white;
+  font-size: 20px;
+}
+
+.link1:hover {
+  color: white;
+}
+
+.link4 {
+  color: white;
+  background-color: orange;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 20px;
+  margin-left: 20px;
+  transition: 0.5s;
+}
+
+.link4:hover {
+  background-color: white;
+  color: black;
+}
+
+.bouton-baniere {
+  background-color: orange;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-right: 10px;
+  font-size: 25px;
+  transition: 0.5s;
+}
+
+.bouton-baniere:hover {
+  background-color: white;
+  color: black;
+}
+
+.baniere {
+  background-color: black;
+  padding: 100px;
+}
+
+.orange {
+  color: orange;
+}
+
+.card {
+  transition: 0.5s;
+}
+
+.card:hover {
+  transform: translateY(-12px);
+  box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.3);
+}
+
+.bouton-2 {
+  border: 1px solid orange;
+  padding: 10px;
+  color: orange;
+  font-size: 25px;
+  padding-left: 20px;
+  padding-right: 20px;
+  transition: 0.5s;
+}
+
+.bouton-2:hover {
+  color: white;
+  border: 1px solid white;
+}
+
+.bouton-3 {
+  margin-top: 10px;
+  color: grey;
+}
+
+.bouton-3:hover {
+  color: grey;
+}
+
+.image1 {
+  border-radius: 50%;
+  border: 1px solid rgb(161, 58, 58);
+  padding: 5px;
+}
+
+.image1:hover {
+  transform: translateY(0.1px);
+}
+
+.image2 {
+  border-radius: 50%;
+  border: 1px solid rgb(161, 58, 58);
+  padding: 5px;
+}
+
+.image3 {
+  border-radius: 50%;
+  border: 1px solid rgb(161, 58, 58);
+  padding: 5px;
+}
+
+.card-body {
+  color: black;
+}
+
+.logo2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.logo0 {
+  font-size: 50px;
+}
+
+.logo3 {
+  font-size: 20px;
+  margin-top: 20px;
+}
+
+.section3 {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.text1 {
+  font-size: 50px;
+  color: black;
+}
+
+.text2 {
+  font-size: 20px;
+  color: black;
+}
+
+.bouton5 {
+  border: 1px solid orange;
+  color: orange;
+  padding: 10px;
+  font-size: 20px;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: 0.5s;
+}
+
+.bouton5:hover {
+  background-color: orange;
+  color: black;
+  margin-top: 50px;
+}
+
+.section3 {
+  margin-top: 50px;
+}
+
+.section4 {
+  background-color: black;
+}
+
+.footer {
+  background-color: black;
+}
+
+/*/ propos /*/
+
+.part1 {
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.propos-button {
+  color: white;
+  background-color: orange;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 20px;
+  margin-left: 20px;
+  padding: 10px;
+  margin-top: 10px;
+  display: inline-block;
+}
+
+.hi {
+  transition: 0.6s;
+}
+
+.hi:hover {
+  transform: translateY(-12px);
+  box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.3);
+}
+
+.by {
+  transition: 0.6s;
+}
+
+.by:hover {
+  transform: translateY(-12px);
+  box-shadow: 5px 5px 10px 5px rgba(0, 0, 0, 0.3);
+}
+.mission {
+  font-size: 50px;
+}
+
+.para1 {
+  font-size: 20px;
+}
+
+.list1 {
+  font-size: 20px;
+}
+
+.titre-produit {
+  font-size: 50px;
+  margin-top: 30px;
+}
+
+.text-produit {
+  font-size: 20px;
+}
+
+.badge {
+  font-size: 20px;
+  background-color: pink;
+  color: black;
+}
+
+.produit2 {
+  color: white;
+  background-color: orange;
+  border-radius: 10px;
+  text-decoration: none;
+  font-size: 20px;
+  padding: 10px;
+  transition: 0.5s;
+}
+
+.produit2:hover {
+  background-color: black;
+  color: white;
+  border: 1px solid black;
+}
+
+.button6 {
+  background-color: orange;
+  color: white;
+  font-size: 20px;
+}
+
+textarea {
+  height: 150px;
+}
+
+label {
+  font-size: 20px;
+}
